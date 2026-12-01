@@ -1,0 +1,111 @@
+{
+  "verified_on": "2026-10-22",
+  "method": "Parse FASTA, uppercase sequences, sort unique sequences, SHA-256 the newline-joined set.",
+  "training_strong": {
+    "count": 742,
+    "sha256": "ab63267646485a864c97578d59ade8b28b25c5bf70bb48acdf1fb065a5dbb468"
+  },
+  "independent_strong": {
+    "count": 100,
+    "sha256": "18e54faef2f064d24ff477f21634e283884ff4e03baf433206e710c64647951d"
+  },
+  "independent_strong_in_training": 100,
+  "mirrors": [
+    {
+      "repo": "https://github.com/chen-bioinfo/iEnhancer-ELM",
+      "commit": "f499f95984d5950f6c799204c4132f38f2776897",
+      "file": "For the first dataset/dataset/original_enhancer_ind.txt",
+      "count": 100,
+      "sha256": "18e54faef2f064d24ff477f21634e283884ff4e03baf433206e710c64647951d",
+      "records": 200,
+      "strong_records": 100,
+      "subset": "first 100 records (strong enhancers)",
+      "training_layer1_sha256": "aed7e3142ab1cd92cebaa96cce677d37166db7e91bde2657ceb0febac1e7dc91",
+      "training_layer2_sha256": "df1495a2347c895f9fea0c6d83fab0adb47a94a84de5871852e71637839c46e6",
+      "training_layer1_count": 2968,
+      "training_layer2_count": 1484,
+      "training_files_layer1": [
+        "For the first dataset/dataset/original_enhancer_train.txt",
+        "For the first dataset/dataset/original_non_enhancer_train.txt"
+      ],
+      "training_files_layer2": [
+        "For the first dataset/dataset/original_enhancer_train.txt"
+      ]
+    },
+    {
+      "repo": "https://github.com/leirufeng/iEnhancer-DCSV",
+      "commit": "e66afdafc65f67c1d11f6c0956e76b53171eed33",
+      "file": "data/layer2/test_strong_enhancers.fa",
+      "count": 100,
+      "sha256": "18e54faef2f064d24ff477f21634e283884ff4e03baf433206e710c64647951d",
+      "records": 100,
+      "strong_records": 100,
+      "subset": "all records",
+      "training_layer1_sha256": "aed7e3142ab1cd92cebaa96cce677d37166db7e91bde2657ceb0febac1e7dc91",
+      "training_layer2_sha256": "df1495a2347c895f9fea0c6d83fab0adb47a94a84de5871852e71637839c46e6",
+      "training_layer1_count": 2968,
+      "training_layer2_count": 1484,
+      "training_files_layer1": [
+        "data/layer1/train_enhancers.fa",
+        "data/layer1/train_nonenhancers.fa"
+      ],
+      "training_files_layer2": [
+        "data/layer2/train_strong_enhancers.fa",
+        "data/layer2/train_weak_enhancers.fa"
+      ]
+    },
+    {
+      "repo": "https://github.com/lhy0322/iEnhancer-BERT",
+      "commit": "6a54f6db5e6b1a71213efcea0f9bb06b796e9de7",
+      "file": "examples/data_process_template/data/layer2/test_strong_enhancers.fa",
+      "count": 100,
+      "sha256": "18e54faef2f064d24ff477f21634e283884ff4e03baf433206e710c64647951d",
+      "records": 100,
+      "strong_records": 100,
+      "subset": "all records",
+      "training_layer1_sha256": "aed7e3142ab1cd92cebaa96cce677d37166db7e91bde2657ceb0febac1e7dc91",
+      "training_layer2_sha256": "df1495a2347c895f9fea0c6d83fab0adb47a94a84de5871852e71637839c46e6",
+      "training_layer1_count": 2968,
+      "training_layer2_count": 1484,
+      "training_files_layer1": [
+        "examples/data_process_template/data/layer1/train_enhancers.fa",
+        "examples/data_process_template/data/layer1/train_nonenhancers.fa"
+      ],
+      "training_files_layer2": [
+        "examples/data_process_template/data/layer2/train_strong_enhancers.fa",
+        "examples/data_process_template/data/layer2/train_weak_enhancers.fa"
+      ]
+    },
+    {
+      "repo": "https://github.com/HaoWuLab-Bioinformatics/iEnhancer-SKNN",
+      "commit": "d00704df0cb87a61feff534fa1591bd6e0e15dc3",
+      "file": "Dataset/Independent test set/test_strong_enhancer.txt",
+      "count": 100,
+      "sha256": "18e54faef2f064d24ff477f21634e283884ff4e03baf433206e710c64647951d",
+      "records": 100,
+      "strong_records": 100,
+      "subset": "all records",
+      "training_layer1_sha256": "aed7e3142ab1cd92cebaa96cce677d37166db7e91bde2657ceb0febac1e7dc91",
+      "training_layer2_sha256": "df1495a2347c895f9fea0c6d83fab0adb47a94a84de5871852e71637839c46e6",
+      "training_layer1_count": 2968,
+      "training_layer2_count": 1484,
+      "training_files_layer1": [
+        "Dataset/Training set/train_strong_enhancer.txt",
+        "Dataset/Training set/train_week_enhancer.txt",
+        "Dataset/Training set/train_non_enhancer.txt"
+      ],
+      "training_files_layer2": [
+        "Dataset/Training set/train_strong_enhancer.txt",
+        "Dataset/Training set/train_week_enhancer.txt"
+      ]
+    }
+  ],
+  "training_layer1": {
+    "count": 2968,
+    "sha256": "aed7e3142ab1cd92cebaa96cce677d37166db7e91bde2657ceb0febac1e7dc91"
+  },
+  "training_layer2": {
+    "count": 1484,
+    "sha256": "df1495a2347c895f9fea0c6d83fab0adb47a94a84de5871852e71637839c46e6"
+  }
+}

@@ -1,0 +1,6 @@
+include README.md
+include requirements.lock
+include environment.yml
+recursive-include scripts *.py
+recursive-include data *.txt *.fasta *.json
+recursive-include results *.npy

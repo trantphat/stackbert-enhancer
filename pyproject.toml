@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=84", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stackbert-enhancer"
+version = "0.1.0"
+description = "Dual-layer BERT stacking ensemble for enhancer identification and strength classification"
+readme = "README.md"
+requires-python = ">=3.14"
+keywords = ["bioinformatics", "enhancer", "DNABERT", "stacking"]
+classifiers = [
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+authors = [
+    { name = "Phat Tran" },
+    { name = "Wooyoung Kim" },
+]
+dependencies = [
+    "numpy>=2.5.5,<3",
+    "pandas>=3.1.2,<4",
+    "scikit-learn>=1.9.1,<2",
+    "torch>=2.15,<2.16",
+    "transformers>=5.24.1,<6",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

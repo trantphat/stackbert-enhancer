@@ -1,0 +1,19 @@
+{
+  "source": "private/supplementary/Supp-S1.pdf",
+  "source_sha256": "3d08c8f3c13228bb29b21d56e2801181e4d144564ab34c62af55cbb7a6c89684",
+  "protocol": "iEnhancer-2L Supplementary S1",
+  "sections": {
+    "strong": {
+      "records": 742,
+      "sha256": "648659c8051645fc28b6e9f6859e72c89438e0a8450ff8c39d15596ace3c6075"
+    },
+    "weak": {
+      "records": 742,
+      "sha256": "e90d8e067221d3763b40bad935e30104e4358761c17f3d821f66d44b70cfd5f7"
+    },
+    "non": {
+      "records": 1484,
+      "sha256": "de674b565df83bbe274336f118ea211ae13bcad5fc2ecac0292bdae038f7153e"
+    }
+  }
+}

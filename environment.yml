@@ -1,0 +1,6 @@
+name: stackbert
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14.10
+  - pip
